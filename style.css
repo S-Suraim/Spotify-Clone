@@ -231,8 +231,13 @@ nav-item{
     align-items: center; 
 }
 .player-control-icon{
-     height: 1rem;
+     font-size: 1.25rem;
      margin-right: 1.75rem;
+     opacity: 0.7;
+     cursor: pointer;
+}
+.player-control-icon:hover{
+     opacity: 1;
 }
 .playback-bar{
     display: flex;
